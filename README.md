@@ -8,6 +8,8 @@
 
 [![Portfólio Interativo](https://img.shields.io/badge/MUNUX_MAINBOARD-Portf%C3%B3lio_Interativo-00ff66?style=for-the-badge&logo=microchip&logoColor=black)](https://munique-feitoza.github.io/Portifolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/munique-feitoza-77034b231/)
+[![Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-003366?style=for-the-badge&logo=academia&logoColor=white)](https://lattes.cnpq.br/3682328283763894)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641037.svg)](https://doi.org/10.5281/zenodo.24641037)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muniquefeitoz4@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_nitroglicerina_/)
 
@@ -76,6 +78,14 @@ Uno a disciplina clássica dos grandes sistemas transacionais (**COBOL, JCL, DB2
 </p>
 
 </div>
+
+---
+
+### 📄 Publicação Científica & Kernel Linux Upstream
+
+* 🔬 **[Artigo Científico (Preprint — Zenodo / CERN)](https://doi.org/10.5281/zenodo.24641037):** *Root Cause Analysis and Fix of a Copy Engine Channel Regression on Pre-Kepler GPUs in the Linux nouveau Driver* — DOI: [`10.5281/zenodo.24641037`](https://doi.org/10.5281/zenodo.24641037)
+* 🐧 **[Linux Kernel Upstream (`drm/nouveau`)](https://patch.msgid.link/20261030202809.28723-1-muniquefeitoz4@gmail.com):** Commit `a2b7b707d75e605d31fb3d85a6b27f8bb2a01413` (*"drm/nouveau: Fix CE channel creation on pre-Kepler GPUs"*), revisado por Dave Airlie e submetido para `-stable` (`6.12`, `6.18` e `7.3`).
+* 🎓 **[Currículo Lattes (CNPq)](https://lattes.cnpq.br/3682328283763894)** · **[App Evento / Links](https://munique-feitoza.github.io/evento/)**
 
 ---
 
