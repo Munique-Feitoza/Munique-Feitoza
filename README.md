@@ -8,10 +8,12 @@
 
 [![Portfólio Interativo](https://img.shields.io/badge/MUNUX_MAINBOARD-Portf%C3%B3lio_Interativo-00ff66?style=for-the-badge&logo=microchip&logoColor=black)](https://munique-feitoza.github.io/Portifolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/munique-feitoza-77034b231/)
-[![Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-003366?style=for-the-badge&logo=academia&logoColor=white)](https://lattes.cnpq.br/3682328283763894)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641037.svg)](https://doi.org/10.5281/zenodo.24641037)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muniquefeitoz4@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_nitroglicerina_/)
+
+[![Artigo Científico](https://img.shields.io/badge/Artigo_Cient%C3%ADfico-Zenodo_DOI-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24641037)
+[![Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-003366?style=for-the-badge&logo=academia&logoColor=white)](https://lattes.cnpq.br/3682328283763894)
+[![App Evento](https://img.shields.io/badge/App_Evento-Links_%26_QR-ff2a85?style=for-the-badge&logo=rocket&logoColor=white)](https://munique-feitoza.github.io/evento/)
 
 <br/>
 
