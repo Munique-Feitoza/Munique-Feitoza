@@ -88,7 +88,7 @@ I bridge the discipline of large-scale transactional systems (**COBOL, JCL, DB2/
 * 🔬 **[Research Paper (Preprint — Zenodo / CERN)](https://doi.org/10.5281/zenodo.24641037):** *Root Cause Analysis and Fix of a Copy Engine Channel Regression on Pre-Kepler GPUs in the Linux nouveau Driver* — DOI: [`10.5281/zenodo.24641037`](https://doi.org/10.5281/zenodo.24641037)
 * 🐧 **Linux Kernel (`torvalds/linux`) — Upstream Merged Commits:**
   * [`ea6e108b09b9`](https://github.com/torvalds/linux/commit/ea6e108b09b91c1686494ff77a6b750a574640fe) — `ALSA: usb-audio: Fix Mic Capture Volume resolution for WebCamera 32e6:9221` *(selected for `-stable` 7.3)*
-  * [`a2b7b707d75e`](https://github.com/torvalds/linux/commit/a2b7b707d75e605d31fb3d85a6b27f8bb2a01413) — `drm/nouveau: Fix CE channel creation on pre-Kepler GPUs` *(reviewed by Dave Airlie; `-stable` 6.12, 6.18, 7.3)*
+  * [`a2b7b707d75e`](https://github.com/torvalds/linux/commit/a2b7b707d75e605d31fb3d85a6b27f8bb2a01413) — `drm/nouveau: Fix CE channel creation on pre-Kepler GPUs` *(reviewed by Dave Airlie; `-stable` 6.6, 6.12, 6.18, 7.3)*
   * [`e9f6df5fa9f9`](https://github.com/torvalds/linux/commit/e9f6df5fa9f93f83e2e2ce6c571658766c1a720a) — `ACPI: processor: idle: Add DMI quirk for HA0QING A520`
 * 🏛️ **Open Mainframe Project (`openmainframeproject/feilong`) — Merged PRs:**
   * [`#1012`](https://github.com/openmainframeproject/feilong/pull/1012) — `Fix zthin C build with GCC 14+ and C23`
