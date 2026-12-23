@@ -17,7 +17,7 @@
 
 <br/>
 
-[![IBM Z Xplore Advanced](https://img.shields.io/badge/IBM_Z_Xplore-Advanced_%C2%B7_Concepts_%C2%B7_Enterprise_COBOL-052FAD?style=flat-square&logo=ibm&logoColor=white)]()
+[![IBM Z Xplore Advanced](https://img.shields.io/badge/IBM_Z_Xplore-AllStar_%C2%B7_HLASM_%C2%B7_COBOL-052FAD?style=flat-square&logo=ibm&logoColor=white)]()
 [![HackerSec TOP 2](https://img.shields.io/badge/HackerSec-TOP_2_Overall_CTF_%7C_HCP_v2-red?style=flat-square&logo=hackthebox&logoColor=white)]()
 [![NASA Space Apps](https://img.shields.io/badge/NASA_Space_Apps-Top_40_Global_Finalist_(2025)-blue?style=flat-square&logo=nasa&logoColor=white)](https://www.spaceappschallenge.org/2025/find-a-team/cosmic-weather-tales/)
 [![Linux](https://img.shields.io/badge/OS-Arch_%2F_Manjaro_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)]()
@@ -32,7 +32,7 @@ Software and Systems Engineer focused on **mission-critical environments, bankin
 
 I bridge the discipline of large-scale transactional systems (**COBOL, JCL, DB2/VSAM, z/Architecture, and LinuxONE**) with modern operating systems engineering, bare-metal telemetry, and offensive/defensive security:
 
-- 🏦 **Mainframe & Mission-Critical Financial Systems:** IBM certified in **IBM Z Xplore – Advanced**, **IBM Z Xplore – Concepts**, and **Enterprise COBOL Programming with VSCode**, with hands-on experience in **Enterprise COBOL**, **IBM z/OS**, **JCL**, **ISPF**, **USS (Unix System Services)**, and **Ansible for z/OS** automation.
+- 🏦 **Mainframe & Mission-Critical Financial Systems:** IBM certified in **IBM Z Xplore All Star, Adavanced and Concepts**, and **Enterprise COBOL Programming with VSCode and z/Architecture Assembler language Part 1 and 2 (HLASM)**, with hands-on experience in **Enterprise COBOL**, **IBM z/OS**, **JCL**, **ISPF**, **USS (Unix System Services)**, and **Ansible for z/OS** automation.
 - ⚙️ **Low-Level Engineering & Linux Internals:** Building native agents in **Rust** and **C**, hardware/firmware debugging, and advanced bare-metal Linux server administration.
 - 🏆 **Cybersecurity & AppSec:** **Top 2 Overall on the HackerSec Leaderboard** (100% of CTF challenges solved) and **HCP v2 (HackerSec Certified Pentester)** certified.
 - 🚀 **International Recognition:** **Global Finalist (Top 40 worldwide)** at the **NASA Space Apps Challenge 2025**.
