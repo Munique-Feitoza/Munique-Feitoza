@@ -32,7 +32,7 @@ Software and Systems Engineer focused on **mission-critical environments, bankin
 
 I bridge the discipline of large-scale transactional systems (**COBOL, JCL, DB2/VSAM, z/Architecture, and LinuxONE**) with modern operating systems engineering, bare-metal telemetry, and offensive/defensive security:
 
-- 🏦 **Mainframe & Mission-Critical Financial Systems:** IBM certified in **IBM Z Xplore All Star, Adavanced and Concepts**, and **Enterprise COBOL Programming with VSCode and z/Architecture Assembler language Part 1 and 2 (HLASM)**, with hands-on experience in **Enterprise COBOL**, **IBM z/OS**, **JCL**, **ISPF**, **USS (Unix System Services)**, and **Ansible for z/OS** automation.
+- 🏦 **Mainframe & Mission-Critical Financial Systems:** IBM certified in **IBM Z Xplore All Star, Advanced and Concepts**, and **Enterprise COBOL Programming with VSCode and z/Architecture Assembler language Part 1 and 2 (HLASM)**, with hands-on experience in **Enterprise COBOL**, **IBM z/OS**, **JCL**, **ISPF**, **USS (Unix System Services)**, and **Ansible for z/OS** automation.
 - ⚙️ **Low-Level Engineering & Linux Internals:** Building native agents in **Rust** and **C**, hardware/firmware debugging, and advanced bare-metal Linux server administration.
 - 🏆 **Cybersecurity & AppSec:** **Top 2 Overall on the HackerSec Leaderboard** (100% of CTF challenges solved) and **HCP v2 (HackerSec Certified Pentester)** certified.
 - 🚀 **International Recognition:** **Global Finalist (Top 40 worldwide)** at the **NASA Space Apps Challenge 2025**.
@@ -83,16 +83,26 @@ I bridge the discipline of large-scale transactional systems (**COBOL, JCL, DB2/
 
 ---
 
-### 📄 Research Paper & Upstream Linux Kernel
+### 📄 Research Paper & Open Source Contributions
 
 * 🔬 **[Research Paper (Preprint — Zenodo / CERN)](https://doi.org/10.5281/zenodo.24641037):** *Root Cause Analysis and Fix of a Copy Engine Channel Regression on Pre-Kepler GPUs in the Linux nouveau Driver* — DOI: [`10.5281/zenodo.24641037`](https://doi.org/10.5281/zenodo.24641037)
-* 🐧 **[Upstream Linux Kernel (`drm/nouveau`)](https://patch.msgid.link/20261030202809.28723-1-muniquefeitoz4@gmail.com):** Commit `a2b7b707d75e605d31fb3d85a6b27f8bb2a01413` (*"drm/nouveau: Fix CE channel creation on pre-Kepler GPUs"*), reviewed by Dave Airlie and submitted for `-stable` (`6.12`, `6.18`, and `7.3`).
+* 🐧 **Linux Kernel (`torvalds/linux`) — Upstream Merged Commits:**
+  * [`ea6e108b09b9`](https://github.com/torvalds/linux/commit/ea6e108b09b91c1686494ff77a6b750a574640fe) — `ALSA: usb-audio: Fix Mic Capture Volume resolution for WebCamera 32e6:9221` *(selected for `-stable` 7.3)*
+  * [`a2b7b707d75e`](https://github.com/torvalds/linux/commit/a2b7b707d75e605d31fb3d85a6b27f8bb2a01413) — `drm/nouveau: Fix CE channel creation on pre-Kepler GPUs` *(reviewed by Dave Airlie; `-stable` 6.12, 6.18, 7.3)*
+  * [`e9f6df5fa9f9`](https://github.com/torvalds/linux/commit/e9f6df5fa9f93f83e2e2ce6c571658766c1a720a) — `ACPI: processor: idle: Add DMI quirk for HA0QING A520`
+* 🏛️ **Open Mainframe Project (`openmainframeproject/feilong`) — Merged PRs:**
+  * [`#1012`](https://github.com/openmainframeproject/feilong/pull/1012) — `Fix zthin C build with GCC 14+ and C23`
+  * [`#1006`](https://github.com/openmainframeproject/feilong/pull/1006) — `Roll back guest on create_vm disk/db failure`
 * 🎓 **[Lattes CV (CNPq)](https://lattes.cnpq.br/3682328283763894)** · **[Event App / Links](https://munique-feitoza.github.io/evento/)**
 
 ---
 
 ### 🚀 Featured Projects
 
+* 🧲 **[Z-Pulse](https://github.com/Munique-Feitoza/z-pulse)**: Embedded Mainframe Cabinet Display (Frame HMI) & z/OS 3-Tier Smart Triage Engine built in **Rust**.
+* 🧱 **[AmberLSM](https://github.com/Munique-Feitoza/amberlsm)**: Embedded LSM-tree key-value engine in **Rust** with **COBOL, JCL, HLASM, and Java** mainframe integration.
+* 🌉 **[IronBridge-390](https://github.com/Munique-Feitoza/IronBridge-390)**: Bridge between JSON APIs and **COBOL/EBCDIC** backends with `COMP-3` packed-decimal encoding.
+* 🎮 **[nouveau-boost](https://github.com/Munique-Feitoza/nouveau-boost)**: Low-level Linux diagnostic, real-time NVKM telemetry, Falcon firmware verifier, and P-State performance tuner for legacy NVIDIA GPUs on Nouveau DRM (built in **Rust**).
 * 🏛️ **[MUNUX OS & Mainframe Lab](https://github.com/Munique-Feitoza/Munux)**: Educational operating system and low-level architecture lab built from scratch in **C, Assembly, and Rust**, alongside hands-on work in **z/Architecture, z/OS, JCL, and COBOL**.
 * 🖥️ **[Server-Controller & Pocket NOC](https://github.com/Munique-Feitoza/server-controller)**: Real-time Linux/bare-metal observability and remote server management platform pairing a native **Rust** agent (`<15MB RAM`) with a **Kotlin (Jetpack Compose)** mobile controller.
 * 🕵️ **[Obscura — Linux Security Sentinel](https://github.com/Munique-Feitoza/Obscura)**: **Rust**-based security sentinel featuring real-time `inotify` monitoring and static analysis of `x86_64` ELF binaries (Shannon entropy calculation, IoC extraction, and automated quarantine).
