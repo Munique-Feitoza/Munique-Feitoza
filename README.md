@@ -99,7 +99,6 @@ I bridge the discipline of large-scale transactional systems (**COBOL, JCL, DB2/
 
 ### 🚀 Featured Projects
 
-* 🧲 **[Z-Pulse](https://github.com/Munique-Feitoza/z-pulse)**: Embedded Mainframe Cabinet Display (Frame HMI) & z/OS 3-Tier Smart Triage Engine built in **Rust**.
 * 🧱 **[AmberLSM](https://github.com/Munique-Feitoza/amberlsm)**: Embedded LSM-tree key-value engine in **Rust** with **COBOL, JCL, HLASM, and Java** mainframe integration.
 * 🌉 **[IronBridge-390](https://github.com/Munique-Feitoza/IronBridge-390)**: Bridge between JSON APIs and **COBOL/EBCDIC** backends with `COMP-3` packed-decimal encoding.
 * 🎮 **[nouveau-boost](https://github.com/Munique-Feitoza/nouveau-boost)**: Low-level Linux diagnostic, real-time NVKM telemetry, Falcon firmware verifier, and P-State performance tuner for legacy NVIDIA GPUs on Nouveau DRM (built in **Rust**).
